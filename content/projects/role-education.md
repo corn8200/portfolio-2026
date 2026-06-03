@@ -13,7 +13,7 @@ links: {}
 
 Embry-Riddle's Unmanned Systems program is one of the few graduate degrees that takes the full systems-engineering view of autonomous platforms — flight dynamics, sensor fusion, mission planning, regulatory frameworks, the integration layer between human operators and autonomous agents.
 
-The relevance to current AI work is direct. Manufacturing AI is fundamentally a human-autonomy teaming problem: an operator and a model sharing a control loop. The vocabulary I learned in Unmanned Systems is the vocabulary I use every day at Tamko.
+The relevance to current AI work is direct. Manufacturing AI is fundamentally a human-autonomy teaming problem: an operator and a model sharing a control loop. The vocabulary I learned in Unmanned Systems is the vocabulary I use every day on the plant floor.
 
 ## Bachelor of Science in Aeronautics
 

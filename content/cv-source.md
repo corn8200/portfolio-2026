@@ -1,22 +1,22 @@
 # John Cornelius
 
-AI & Six Sigma Lead, Tamko Building Products. Based in Harpers Ferry, West Virginia. US-eligible. Open to roles, advisory engagements, and serious conversations.
+AI & Six Sigma Lead at a national building-products manufacturer. Based in Harpers Ferry, West Virginia. US-eligible. Open to roles, advisory engagements, and serious conversations.
 
 corn82@icloud.com · github.com/corn8200
 
 ## Summary
 
-AI & Six Sigma Lead at Tamko Building Products. I scale real-time analytics, predictive maintenance, AI-tuned process control, and operator-facing automation across nine manufacturing plants. The discipline behind it comes from a twenty-year Army aviation career: standardize the work, train the standard, evaluate performance, then improve the system.
+AI & Six Sigma Lead at a national building-products manufacturer — a 24/7 continuous-process operation. I scale real-time analytics, predictive maintenance, AI-tuned process control, and operator-facing automation across nine manufacturing plants. The discipline behind it comes from a twenty-year Army aviation career: standardize the work, train the standard, evaluate performance, then improve the system.
 
 ## Experience
 
-### Tamko Building Products — AI & Six Sigma Lead (Corporate)
+### National building-products manufacturer — AI & Six Sigma Lead (Corporate)
 
-*2024 — present.* Lead AI and Six Sigma practice across nine plants. Bring proven operational AI patterns out of one subsidiary and into the broader enterprise: real-time analytics, predictive control, digital-twin monitoring, automated reporting, and the human workflow that has to surround each of those for them to stick on a factory floor.
+*2024 — present.* Lead AI and Six Sigma practice across nine plants. Bring proven operational AI patterns out of one operation and into the broader enterprise: real-time analytics, predictive control, digital-twin monitoring, automated reporting, and the human workflow that has to surround each of those for them to stick on a factory floor.
 
-### Tamko Building Products / Allmine Paving — Operations Manager → AI & Six Sigma Lead
+### National building-products manufacturer — Operations Manager → AI & Six Sigma Lead
 
-*2022 — 2024.* Joined as Quality and Raw Materials Manager. Promoted twice in roughly three years: to Operations Manager, then to the corporate AI & Six Sigma Lead role. Owned plant accountability for safety, quality, production, cost, and people. Shipped real-time analytics, AI-based PID tuning, AI-assisted shift hand-offs, and SCADA-driven digital-twin monitoring. Process waste and downtime improvements are documented internally; I can walk through the before/after method in a private conversation.
+*2022 — 2024.* Joined as Quality and Raw Materials Manager. Promoted twice in roughly three years: to Operations Manager, then to the corporate AI & Six Sigma Lead role. Owned plant accountability for safety, quality, production, cost, and people. Shipped real-time analytics, AI-based PID tuning, AI-assisted shift hand-offs, and SCADA-driven digital-twin monitoring. Process waste and downtime improvements are finance-verified and documented internally; I can walk through the before/after method in a private conversation.
 
 ### U.S. Army — Aviation, Special Operations, and Service Leadership
 

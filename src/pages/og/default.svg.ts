@@ -26,7 +26,7 @@ export const GET: APIRoute = () => {
       John Cornelius
     </text>
     <text x="0" y="320" font-family="ui-sans-serif, -apple-system, system-ui" font-weight="450" font-size="34" fill="#C7BEAD">
-      AI &amp; Six Sigma Lead, Tamko &middot; Veteran, 160th SOAR
+      AI &amp; Six Sigma Lead &middot; Veteran, 160th SOAR
     </text>
     <text x="0" y="450" font-family="ui-monospace, monospace" font-size="20" letter-spacing="2" fill="#B4AB9C">
       cv.jcornelius.net  &#x2022;  corn82@icloud.com
