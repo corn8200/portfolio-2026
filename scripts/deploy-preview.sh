@@ -6,13 +6,13 @@ set -euo pipefail
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$PROJECT_DIR"
 
-if [[ ! -f "$HOME/.config/op-service-account-token" ]]; then
-  echo "ERROR: 1Password service-account token missing." >&2
+OP_RUNNER="${OP_RUNNER:-$HOME/.config/op-service-account-run.sh}"
+if [[ ! -x "$OP_RUNNER" ]]; then
+  echo "ERROR: 1Password service-account runner missing: $OP_RUNNER" >&2
   exit 1
 fi
-export OP_SERVICE_ACCOUNT_TOKEN="$(cat "$HOME/.config/op-service-account-token")"
-export CLOUDFLARE_API_TOKEN="$(op read 'op://MachineAutoBiz/CLOUDFLARE_API_TOKEN_FLEET/password')"
-export CLOUDFLARE_ACCOUNT_ID="$(op read 'op://MachineAutoBiz/CLOUDFLARE_ACCOUNT_ID/password')"
+export CLOUDFLARE_API_TOKEN="$("$OP_RUNNER" read 'op://MachineAutoBiz/CLOUDFLARE_API_TOKEN_FLEET/password')"
+export CLOUDFLARE_ACCOUNT_ID="$("$OP_RUNNER" read 'op://MachineAutoBiz/CLOUDFLARE_ACCOUNT_ID/password')"
 
 # Ensure local env is hydrated.
 bash "$PROJECT_DIR/scripts/setup-env.sh" >/dev/null

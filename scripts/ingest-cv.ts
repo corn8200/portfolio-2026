@@ -49,9 +49,12 @@ function readDevVars(): Record<string, string> {
 }
 
 function opRead(path: string): string {
-  const token = readFileSync(`${process.env.HOME}/.config/op-service-account-token`, 'utf8').trim();
-  const output = execFileSync('op', ['read', path], {
-    env: { ...process.env, OP_SERVICE_ACCOUNT_TOKEN: token },
+  const runner = `${process.env.HOME}/.config/op-service-account-run.sh`;
+  if (!existsSync(runner)) {
+    throw new Error(`1Password service-account runner missing: ${runner}`);
+  }
+  const output = execFileSync(runner, ['read', path], {
+    env: process.env,
     encoding: 'utf8',
   });
   return output.trim();
